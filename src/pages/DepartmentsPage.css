@@ -1,0 +1,34 @@
+.departments-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.departments-intro h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.departments-intro p {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.departments-all-link {
+  display: flex;
+  justify-content: center;
+  padding-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .departments-intro h1 {
+    font-size: 1.5rem;
+  }
+}

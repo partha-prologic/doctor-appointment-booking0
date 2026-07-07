@@ -1,0 +1,60 @@
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.booking-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.booking-form-field label {
+  font-size: 0.8438rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.booking-form-field input,
+.booking-form-field textarea {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  resize: vertical;
+}
+
+.booking-form-field input:focus,
+.booking-form-field textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.booking-form-inline {
+  display: flex;
+  gap: 8px;
+}
+
+.booking-form-inline input {
+  flex: 1;
+}
+
+.booking-form-inline .btn {
+  flex-shrink: 0;
+}
+
+.booking-form-found {
+  font-size: 0.8438rem;
+  font-weight: 600;
+  color: var(--color-success);
+  margin: 0;
+}
+
+.booking-form-error {
+  color: var(--color-danger);
+  font-size: 0.8438rem;
+  margin: 0;
+}

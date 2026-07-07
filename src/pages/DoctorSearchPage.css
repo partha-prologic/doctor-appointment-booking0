@@ -1,0 +1,40 @@
+.doctor-search-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.doctor-search-back {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.doctor-search-back:hover {
+  color: var(--color-primary-dark);
+}
+
+.doctor-search-intro h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.doctor-search-intro p {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 640px) {
+  .doctor-search-intro h1 {
+    font-size: 1.5rem;
+  }
+}

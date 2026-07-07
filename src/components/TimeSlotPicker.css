@@ -1,0 +1,79 @@
+.time-slot-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.time-slot-days {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.time-slot-day {
+  flex-shrink: 0;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: 8px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.time-slot-day:hover {
+  border-color: var(--color-primary);
+}
+
+.time-slot-day.is-active {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: white;
+}
+
+.time-slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 10px;
+}
+
+.time-slot-btn {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: var(--radius-sm);
+  padding: 10px 8px;
+  font-size: 0.8438rem;
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.time-slot-btn:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary-dark);
+}
+
+.time-slot-btn.is-selected {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+.time-slot-btn:disabled {
+  background: #f3f4f6;
+  color: var(--color-text-subtle);
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.time-slot-empty {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
